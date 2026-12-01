@@ -1,11 +1,11 @@
 {
-  "last_checked": "2026-11-30T09:49:51+00:00",
-  "monitor_date": "2026-11-30",
+  "last_checked": "2026-12-01T17:21:49+00:00",
+  "monitor_date": "2026-12-01",
   "summary": {
     "conferences": 8,
     "upcoming_deadlines": 5,
     "tpc_nominations": 0,
-    "aec_nominations": 2
+    "aec_nominations": 3
   },
   "conferences": [
     {
@@ -20,7 +20,7 @@
           "label": "Main Conference Paper Submission",
           "date": "2027-02-02",
           "display_date": "Tuesday, February 2, 2027",
-          "days_remaining": 64,
+          "days_remaining": 63,
           "status": "upcoming",
           "source_url": "https://conferences.sigcomm.org/sigcomm/2027/"
         }
@@ -29,7 +29,7 @@
         "label": "Main Conference Paper Submission",
         "date": "2027-02-02",
         "display_date": "Tuesday, February 2, 2027",
-        "days_remaining": 64,
+        "days_remaining": 63,
         "status": "upcoming",
         "source_url": "https://conferences.sigcomm.org/sigcomm/2027/"
       },
@@ -68,7 +68,7 @@
           "label": "Paper titles and abstracts",
           "date": "2026-04-16",
           "display_date": "Thursday, April 16, 2026",
-          "days_remaining": -228,
+          "days_remaining": -229,
           "status": "passed",
           "source_url": "https://www.usenix.org/conference/nsdi27/call-for-papers"
         },
@@ -76,7 +76,7 @@
           "label": "Full paper submissions",
           "date": "2026-04-23",
           "display_date": "Thursday, April 23, 2026",
-          "days_remaining": -221,
+          "days_remaining": -222,
           "status": "passed",
           "source_url": "https://www.usenix.org/conference/nsdi27/call-for-papers"
         },
@@ -84,7 +84,7 @@
           "label": "Paper titles and abstracts",
           "date": "2026-09-10",
           "display_date": "Thursday, September 10, 2026",
-          "days_remaining": -81,
+          "days_remaining": -82,
           "status": "passed",
           "source_url": "https://www.usenix.org/conference/nsdi27/call-for-papers"
         },
@@ -92,7 +92,7 @@
           "label": "Full paper submissions",
           "date": "2026-09-17",
           "display_date": "Thursday, September 17, 2026",
-          "days_remaining": -74,
+          "days_remaining": -75,
           "status": "passed",
           "source_url": "https://www.usenix.org/conference/nsdi27/call-for-papers"
         }
@@ -138,7 +138,7 @@
           "label": "Abstract registrations",
           "date": "2026-12-01",
           "display_date": "Tuesday, December 1, 2026",
-          "days_remaining": 1,
+          "days_remaining": 0,
           "status": "upcoming",
           "source_url": "https://www.usenix.org/conference/osdi27/call-for-papers"
         },
@@ -146,7 +146,7 @@
           "label": "Complete paper submissions",
           "date": "2026-12-08",
           "display_date": "Tuesday, December 8, 2026",
-          "days_remaining": 8,
+          "days_remaining": 7,
           "status": "upcoming",
           "source_url": "https://www.usenix.org/conference/osdi27/call-for-papers"
         }
@@ -155,7 +155,7 @@
         "label": "Abstract registrations",
         "date": "2026-12-01",
         "display_date": "Tuesday, December 1, 2026",
-        "days_remaining": 1,
+        "days_remaining": 0,
         "status": "upcoming",
         "source_url": "https://www.usenix.org/conference/osdi27/call-for-papers"
       },
@@ -255,7 +255,7 @@
           "label": "Paper titles and abstracts",
           "date": "2026-05-07",
           "display_date": "Thursday, May 7, 2026",
-          "days_remaining": -207,
+          "days_remaining": -208,
           "status": "passed",
           "source_url": "https://2027.eurosys.org/cfp.html"
         },
@@ -263,7 +263,7 @@
           "label": "Full paper submissions",
           "date": "2026-05-14",
           "display_date": "Thursday, May 14, 2026",
-          "days_remaining": -200,
+          "days_remaining": -201,
           "status": "passed",
           "source_url": "https://2027.eurosys.org/cfp.html"
         },
@@ -271,7 +271,7 @@
           "label": "Paper titles and abstracts",
           "date": "2026-09-17",
           "display_date": "Thursday, September 17, 2026",
-          "days_remaining": -74,
+          "days_remaining": -75,
           "status": "passed",
           "source_url": "https://2027.eurosys.org/cfp.html"
         },
@@ -279,7 +279,7 @@
           "label": "Full paper submissions",
           "date": "2026-09-24",
           "display_date": "Thursday, September 24, 2026",
-          "days_remaining": -67,
+          "days_remaining": -68,
           "status": "passed",
           "source_url": "https://2027.eurosys.org/cfp.html"
         }
@@ -305,12 +305,13 @@
         "https://2027.eurosys.org/pc.html"
       ],
       "aec_nomination": {
-        "status": "not_found",
-        "url": "https://2027.eurosys.org/cfp.html",
-        "label": "No AEC self-nomination information found on the monitored official page."
+        "status": "found",
+        "url": "https://forms.gle/qcUT5PR5tAUANzFw5",
+        "label": "AEC self-nomination form"
       },
       "aec_sources_checked": [
-        "https://2027.eurosys.org/cfp.html"
+        "https://2027.eurosys.org/cfp.html",
+        "https://sysartifacts.github.io/eurosys2027/aec-call"
       ]
     },
     {
@@ -325,7 +326,7 @@
           "label": "Full paper submission",
           "date": "2026-04-15",
           "display_date": "April 15, 2026",
-          "days_remaining": -229,
+          "days_remaining": -230,
           "status": "passed",
           "source_url": "https://www.asplos-conference.org/asplos2027/cfp/"
         },
@@ -333,7 +334,7 @@
           "label": "Full paper submission",
           "date": "2026-09-09",
           "display_date": "September 9, 2026",
-          "days_remaining": -82,
+          "days_remaining": -83,
           "status": "passed",
           "source_url": "https://www.asplos-conference.org/asplos2027/cfp/"
         }
@@ -376,7 +377,7 @@
           "label": "Paper Submission",
           "date": "2026-12-04",
           "display_date": "December 4, 2026",
-          "days_remaining": 4,
+          "days_remaining": 3,
           "status": "upcoming",
           "source_url": "https://conferences.sigcomm.org/co-next/2027/#!/cfp"
         },
@@ -384,7 +385,7 @@
           "label": "Paper Submission",
           "date": "2027-06-04",
           "display_date": "June 4, 2027",
-          "days_remaining": 186,
+          "days_remaining": 185,
           "status": "upcoming",
           "source_url": "https://conferences.sigcomm.org/co-next/2027/#!/cfp"
         }
@@ -393,7 +394,7 @@
         "label": "Paper Submission",
         "date": "2026-12-04",
         "display_date": "December 4, 2026",
-        "days_remaining": 4,
+        "days_remaining": 3,
         "status": "upcoming",
         "source_url": "https://conferences.sigcomm.org/co-next/2027/#!/cfp"
       },
