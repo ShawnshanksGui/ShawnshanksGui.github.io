@@ -23,7 +23,7 @@ Previously, I received my B.S. in Automation and M.S. in Computer Science, respe
 <h1><strong>What's New</strong></h1>
 <!-- <h1><strong><span style="color:#1E90FF">What's New</span></strong></h1> -->
 
-* [2026-12].  Serving on the PC of [**SIGCOMM 20227**](https://conferences.sigcomm.org/sigcomm/2027/cfp/). Please submit!
+* [2026-12].  Serving on the PC of [**SIGCOMM 2027**](https://conferences.sigcomm.org/sigcomm/2027/cfp/). Please submit!
 * [2026-11].  Serving on the PC of [**CoNEXT 2027**](https://conferences.sigcomm.org/co-next/2027/#!/cfp). Please submit!
 * [2026-06].  PReCCL accepted to **SIGCOMM 2026**. Congratulations to Zhiyong Chen.
 * [2026-05].  TPC member for INFOCOM 2027 and ICNP 2026.
