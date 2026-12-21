@@ -63,7 +63,7 @@ CONFERENCES = [
         "name": "ACM ATC",
         "area": "Systems",
         "urls": [
-            "https://sigops.org/s/conferences/atc/{year}/cfp.html",
+            "https://atc.sigops.org/{year}/call-for-papers/",
         ],
         "aec_urls": [
             "https://sysartifacts.github.io/atc{year}/aec-call"
@@ -110,10 +110,12 @@ DATE_PATTERN = re.compile(
     r"\b(?:"
     r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+)?"
     r"(?:"
-    r"(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+    r"(?:January|February|March|April|May|June|July|August|September|October|November|December|"
+    r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)"
     r"\s+\d{1,2}(?:st|nd|rd|th)?(?:,)?\s+20\d{2}"
     r"|"
-    r"\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)"
+    r"\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December|"
+    r"Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)"
     r"\s+20\d{2}"
     r")\b",
     re.IGNORECASE,
@@ -208,7 +210,8 @@ def normalize_date(value: str) -> str | None:
     cleaned = re.sub(r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+", "", value)
     cleaned = re.sub(r"(\d)(?:st|nd|rd|th)", r"\1", cleaned)
     cleaned = cleaned.replace(",", "")
-    for fmt in ("%B %d %Y", "%d %B %Y"):
+    cleaned = re.sub(r"\bSept\b", "Sep", cleaned, flags=re.IGNORECASE)
+    for fmt in ("%B %d %Y", "%d %B %Y", "%b %d %Y", "%d %b %Y"):
         try:
             return datetime.strptime(cleaned, fmt).date().isoformat()
         except ValueError:

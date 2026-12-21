@@ -18,6 +18,10 @@ class ConferenceMonitorTests(unittest.TestCase):
         atc = next(conference for conference in monitor.CONFERENCES if conference["id"] == "atc")
         self.assertEqual(atc["name"], "ACM ATC")
         self.assertTrue(all("usenix.org" not in url for url in atc["urls"]))
+        self.assertEqual(
+            atc["urls"],
+            ["https://atc.sigops.org/{year}/call-for-papers/"],
+        )
 
     def test_parse_html_ignores_scripts_and_resolves_links(self):
         tokens, links = monitor.parse_html(
@@ -53,6 +57,14 @@ class ConferenceMonitorTests(unittest.TestCase):
             date(2026, 5, 1),
         )
         self.assertEqual(deadlines[0]["date"], "2026-06-10")
+
+    def test_extract_deadlines_accepts_abbreviated_uppercase_month(self):
+        deadlines = monitor.extract_deadlines(
+            ["19 JAN 2027", "Submission deadline", "No extensions"],
+            "https://atc.sigops.org/2027/call-for-papers/",
+            date(2026, 12, 21),
+        )
+        self.assertEqual(deadlines[0]["date"], "2027-01-19")
 
     def test_nomination_requires_explicit_nomination_language(self):
         ordinary = monitor.extract_nomination(
