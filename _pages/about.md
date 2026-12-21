@@ -77,9 +77,9 @@ Fei Long, Kaihui Gao\*, Li Chen\*, Dan Li, Yiwei Zhang, <u>Fei Gui</u>, Yitao Xi
 <!-- * Shadow TPC member: **ACM EuroSys 2026, ACM CoNEXT 2025**. -->
 * TPC member: 
 
-** 2027: **ACM SIGCOMM**, **ACM CoNEXT**, **IEEE INFOCOM**
+- 2027: **ACM SIGCOMM**, **ACM CoNEXT**, **IEEE INFOCOM**
 
-** 2026: **ACM SIGCOMM**, **IEEE ICNP**.
+- 2026: **ACM SIGCOMM**, **IEEE ICNP**.
 
 <!-- * Artifact Evaluation TPC member: **USENIX NSDI 2026**, **ACM ASPLOS 2026**, **ACM SOSP 2025**. -->
 
