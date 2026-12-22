@@ -11,7 +11,8 @@ redirect_from:
 I am currently an Assistant Researcher at Zhongguancun Laboratory, working closely with [Dr. Kaihui Gao](https://gaokaihui.com/) and [Prof. Li Chen](https://li-ch.github.io/resume/).
 I received my Ph.D. degree with high honors from Tsinghua University in 2025, where I was fortunate to be advised by [Prof. Dan Li](https://nasp.cs.tsinghua.edu.cn/lidan.html). 
 
-My research interests lie primarily in simulation of networked systems, AI infra and AI for networking. I have published several papers in top-tier computer networking venues, including USENIX NSDI and ACM SIGCOMM. I have served as a TPC member for SIGCOMM 2026 and am serving as a TPC member for SIGCOMM 2027 and CoNEXT 2027.
+My research interests lie primarily in simulation of networked systems, AI infra and AI for networking. I have published several papers in top-tier computer networking venues, including ACM SIGCOMM and USENIX NSDI. I have served as a TPC member for SIGCOMM 2026 and am serving as a TPC member for SIGCOMM 2027 and CoNEXT 2027.
+
 <!-- 
 Previously, I received my B.S. in Automation and M.S. in Computer Science, respectively, from Xiangtan University, where I was fortunate to be advised by [Prof. Zhetao Li](https://faculty.jnu.edu.cn/xxkxjsxy/lzt3/list.htm).
  -->
@@ -77,9 +78,9 @@ Fei Long, Kaihui Gao\*, Li Chen\*, Dan Li, Yiwei Zhang, <u>Fei Gui</u>, Yitao Xi
 <!-- * Shadow TPC member: **ACM EuroSys 2026, ACM CoNEXT 2025**. -->
 * TPC member: 
 
-- 2027: **ACM SIGCOMM**, **ACM CoNEXT**, **IEEE INFOCOM**
+  - 2027: **ACM SIGCOMM**, **ACM CoNEXT**, **IEEE INFOCOM**
 
-- 2026: **ACM SIGCOMM**, **IEEE ICNP**.
+  - 2026: **ACM SIGCOMM**, **IEEE ICNP**.
 
 <!-- * Artifact Evaluation TPC member: **USENIX NSDI 2026**, **ACM ASPLOS 2026**, **ACM SOSP 2025**. -->
 
